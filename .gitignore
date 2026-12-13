@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated files
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Nested sandbox Git repository
+sandbox/.git/

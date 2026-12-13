@@ -1,0 +1,6 @@
+*.db
+__pycache__
+.pytest_cache
+seed.py
+__init__.py
+baseline
